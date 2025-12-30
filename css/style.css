@@ -1,0 +1,291 @@
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(../images/galaxy2.jpg);
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+}
+
+.galaxy {
+    position: absolute;
+    animation: rotate infinite linear 6s;
+}
+
+.sun {
+    width: 100px;
+}
+
+.image {
+    width: 100px;
+}
+
+.planet1 {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 5s;
+}
+
+.image1 {
+    width: 70px;
+    animation: rotate infinite linear 5s;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+.planet2 {
+    width: 350px;
+    height: 350px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 7s;
+
+}
+
+.image2 {
+    width: 60px;
+    position: absolute;
+    top: 10%;
+    animation: rotate infinite linear 7s;
+}
+
+.planet3 {
+    width: 550px;
+    height: 550px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 15s;
+}
+
+.image3 {
+    width: 80px;
+    position: absolute;
+    top: 18%;
+    animation: rotate infinite linear 15s;
+}
+
+.planet4 {
+    width: 700px;
+    height: 700px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 25s;
+}
+
+.image4 {
+    width: 70px;
+    position: absolute;
+    top: 23%;
+    animation: rotate infinite linear 25s;
+}
+
+.planet5 {
+    width: 900px;
+    height: 900px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 35s;
+
+}
+
+.image5 {
+    width: 105px;
+    position: absolute;
+    top: 21%;
+    animation: rotate infinite linear 35s;
+}
+
+.planet6 {
+    width: 1100px;
+    height: 1100px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 45s;
+
+}
+
+.image6 {
+    width: 105px;
+    position: absolute;
+    top: 23%;
+    animation: rotate infinite linear 45s;
+}
+
+.planet7 {
+    width: 1300px;
+    height: 1300px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 55s;
+
+}
+
+.image7 {
+    width: 80px;
+    position: absolute;
+    top: 30%;
+    animation: rotate infinite linear 55s;
+}
+
+.planet8 {
+    width: 1500px;
+    height: 1500px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    animation: rotate infinite linear 65s;
+
+}
+
+.image8 {
+    width: 120px;
+    position: absolute;
+    top: 27%;
+    animation: rotate infinite linear 65s;
+}
+
+.star1 {
+    animation: moving infinite linear 10s;
+    position: absolute;
+    width: 70px;
+
+}
+
+@keyframes moving {
+    from {
+        left: 0%;
+    }
+
+    to {
+        left: 100%;
+    }
+
+}
+
+.star2 {
+    animation: up infinite linear 10s;
+    position: absolute;
+    width: 70px;
+}
+
+@keyframes up {
+    from {
+        top: 0%;
+    }
+
+    to {
+        top: 100%;
+    }
+}
+
+.star3 {
+    animation: up infinite linear 10s;
+    position: absolute;
+    width: 70px;
+    left: 30%;
+}
+
+.star4 {
+    animation: up infinite linear 10s;
+    position: absolute;
+    width: 70px;
+    left: 60%;
+}
+
+.star5 {
+    animation: moving infinite linear 10s;
+    position: absolute;
+    width: 70px;
+    top: 30%;
+}
+
+.star6 {
+    animation: moving infinite linear 31s;
+    position: absolute;
+    width: 70px;
+    top: 10%;
+}
+
+.star7 {
+    animation: moving infinite linear 20s;
+    position: absolute;
+    width: 70px;
+    top: 20%;
+}
+
+.star8 {
+    animation: moving infinite linear 14s;
+    position: absolute;
+    width: 70px;
+    top: 40%;
+}
+
+.star9 {
+    animation: moving infinite linear 5s;
+    position: absolute;
+    width: 70px;
+    top: 70%;
+}
+
+.space {
+    width: 300px;
+    position: absolute;
+    animation: ghoro infinite linear 20s;
+
+
+}
+
+@keyframes ghoro {
+    from {
+        right: 0%;
+        transform: rotate(0deg);
+    }
+
+    to {
+        right: 100%;
+        transform: rotate(360deg);
+    }
+}
+
+.space1 {
+    width: 300px;
+    position: absolute;
+    animation: ghoro1 infinite linear 10s;
+right: 30%;
+
+}
+
+@keyframes ghoro1 {
+    from {
+        top: 0%;
+        transform: rotate(0deg);
+    }
+
+    to {
+        top: 100%;
+        transform: rotate(360deg);
+    }
+}
